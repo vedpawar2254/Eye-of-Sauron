@@ -1,0 +1,12 @@
+ultralytics
+torch
+onnx
+onnxruntime
+onnxslim
+opencv-python-headless
+numpy
+Pillow
+pycocotools
+fvcore
+tqdm
+pyyaml

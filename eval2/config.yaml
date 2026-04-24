@@ -1,0 +1,25 @@
+vehicle_detector:
+  weights_pt: "yolo26n.pt"                          # auto-downloaded by ultralytics
+  weights_onnx: "weights/vehicle_detector_fp32.onnx"
+  weights_int8: "weights/vehicle_detector_int8.onnx"
+  input_size: 416                                   # ~2.28 GFLOPs (vs 5.4 at 640)
+  conf_threshold: 0.4
+  iou_threshold: 0.45                               # PyTorch path only; ONNX path is NMS-free
+  classes: [2, 3, 5, 7]                             # car, motorcycle, bus, truck
+
+preprocessing:
+  clahe_clip: 2.0
+  clahe_tile: 8
+  hsv_v_max: 200
+  plate_clahe_clip: 3.0                             # Eval 3: stronger CLAHE for plate crops
+  plate_clahe_tile: 4
+
+benchmark:
+  warmup_runs: 10
+  timed_runs: 100
+  calibration_images: 200
+
+coco:
+  val_images_dir: "coco/val2017"
+  annotations_file: "coco/annotations/instances_val2017.json"
+  vehicle_cat_ids: [3, 4, 6, 8]   # 1-indexed COCO IDs: car=3, moto=4, bus=6, truck=8

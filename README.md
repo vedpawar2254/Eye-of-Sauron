@@ -45,7 +45,7 @@ Be deployed as a working application (local, cloud, or edge device)
 - https://www.researchgate.net/publication/369309033_Edge-Computing-Facilitated_Nighttime_Vehicle_Detection_Investigations_With_CLAHE-Enhanced_Images 
 – https://universe.roboflow.com/datacluster-labs-agryi/indian-number-plates-9oobq
 - https://www.kaggle.com/datasets/deepakat002/indian-vehicle-number-plate-yolo-annotation
-- https://www.ijcaonline.org/archives/volume187/number48/real-time-indian-number-plate-recognition-with-yolov11-and-easyocr-a-vision-based-pipeline/ 
+- https://www.ijcaonline.org/archives/volume187/number48/real-time-indian-number-plate-recognition-with-yolov11-and-easyocr-a-vision-based-pipeline/ (outdated)
 
 
 
