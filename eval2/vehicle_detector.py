@@ -348,7 +348,7 @@ class VehicleDetector:
             model_input=fp32_path,
             model_output=int8_path,
             calibration_data_reader=reader,
-            quant_type=QuantType.QInt8,
+            weight_type=QuantType.QInt8,
             quant_format=QuantFormat.QDQ,
             per_channel=True,
             reduce_range=False,
