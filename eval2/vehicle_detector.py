@@ -1,8 +1,8 @@
 """
-vehicle_detector.py — YOLO26n-based vehicle detection module.
+vehicle_detector.py — YOLO26s-based vehicle detection module.
 
 Supports three backends:
-  pytorch    — Ultralytics YOLO26n (default, auto-downloads weights)
+  pytorch    — Ultralytics YOLO26s (default, auto-downloads weights)
   onnx_fp32  — FP32 ONNX (generated via --export-onnx)
   onnx_int8  — INT8 ONNX (generated via --quantize-int8)
 
@@ -60,7 +60,7 @@ class Detection:
 
 
 class VehicleDetector:
-    """YOLO26n vehicle detector supporting PyTorch and ONNX backends."""
+    """YOLO26s vehicle detector supporting PyTorch and ONNX backends."""
 
     COCO_VEHICLE_CLASSES = COCO_VEHICLE_CLASSES
 
@@ -150,9 +150,9 @@ class VehicleDetector:
         return boxes, confs, cls_ids
 
     def _infer_onnx(self, img_bgr: np.ndarray) -> Tuple[np.ndarray, np.ndarray, np.ndarray]:
-        """Run ONNX inference for YOLO26n NMS-free output.
+        """Run ONNX inference for YOLO26s NMS-free output.
 
-        YOLO26n default export outputs (1, 300, 6): top-300 detections already
+        YOLO26s default export outputs (1, 300, 6): top-300 detections already
         deduplicated by the model — no NMS needed. This is the architecture
         advantage cited in eval1: "single forward pass, no post-processing bottleneck."
 
