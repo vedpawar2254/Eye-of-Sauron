@@ -31,7 +31,7 @@
 
 5. Deployment (1 min)
    — ONNX + INT8, GPU primary / CPU fallback
-   — Streamlit: AUTHORIZED / UNAUTHORIZED + CSV log
+   — Streamlit: AUTHORIZED / UNAUTHORIZED + CSV log  (app layer only — use-case demo)
    — 5-command setup
 
 ## Key Numbers to Have Ready

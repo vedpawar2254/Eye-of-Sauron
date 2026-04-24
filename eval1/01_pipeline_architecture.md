@@ -79,8 +79,8 @@ INPUT
          │
          ▼
 ┌────────────────────┐
-│  STREAMLIT APP     │   AUTHORIZED (green) / UNAUTHORIZED (red)
-│                    │   Editable whitelist, detection log, CSV export
+│  STREAMLIT APP     │   AUTHORIZED (green) / UNAUTHORIZED (red)  [app layer only]
+│                    │   Editable whitelist, detection log, CSV export  [use-case demo]
 │                    │   Edge device emulator: 5 device profiles,
 │                    │   per-stage latency, estimated FPS
 └────────────────────┘

@@ -15,6 +15,10 @@ The system is not a research demo. It is an access control and monitoring tool.
 A JSON blob with bounding boxes is NOT actionable. The deployment must show
 AUTHORIZED / UNAUTHORIZED status and a log. This affects the 10% deployment score.
 
+> **Note:** The whitelist / authorize logic is a lightweight application layer only —
+> it is NOT a core pipeline requirement from the SOT. It demonstrates a real-world
+> gated community use case and supports the deployment score. Keep it lowkey.
+
 ---
 
 ## What We're Building (Mandated by Challenge PDF)
@@ -461,8 +465,8 @@ deployment:
 1. Image upload or webcam/video input
 2. Real-time bounding box overlay (vehicle in blue, plate in green/red)
 3. Detected plate text displayed prominently
-4. AUTHORIZED (green banner) / UNAUTHORIZED (red banner) based on whitelist
-5. Editable whitelist in sidebar
+4. AUTHORIZED (green banner) / UNAUTHORIZED (red banner) based on whitelist  ← app layer only
+5. Editable whitelist in sidebar  ← app layer only
 6. Detection log table (timestamp, plate, confidence, authorized)
 7. Download log as CSV button
 8. Setup: single `pip install -r requirements.txt` + `streamlit run app.py`

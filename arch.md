@@ -117,8 +117,8 @@ INPUT (image or video frame)
 ┌─────────────────────────────────────────────────────┐
 │ STREAMLIT APP                                       │  ← BONUS +2 (clean UI)
 │  • Live bounding box overlay                        │
-│  • AUTHORIZED (green) / UNAUTHORIZED (red)          │
-│  • Editable whitelist in sidebar                    │
+│  • AUTHORIZED (green) / UNAUTHORIZED (red)          │  ← app layer only
+│  • Editable whitelist in sidebar                    │    (use-case demo, not pipeline req)
 │  • Detection log table + CSV download               │
 │  • Image upload + video/webcam mode                 │
 │  • Edge device emulator panel:                      │

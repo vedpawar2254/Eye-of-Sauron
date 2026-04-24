@@ -121,8 +121,8 @@ Features:
 - Image upload (JPG/PNG) and video upload (MP4/AVI)
 - Real-time bounding box overlay: vehicle (blue), plate (green/red)
 - Detected plate text displayed prominently with confidence score
-- AUTHORIZED (green banner) / UNAUTHORIZED (red banner)
-- Editable authorized plates list in sidebar
+- AUTHORIZED (green banner) / UNAUTHORIZED (red banner)  ← app layer only (use-case demo)
+- Editable authorized plates list in sidebar  ← app layer only
 - Detection log table: timestamp, plate, confidence, status
 - Download log as CSV
 - **Edge device emulator panel** (see below)
